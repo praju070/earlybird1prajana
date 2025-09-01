@@ -1,0 +1,16 @@
+To milaing the format in vs code if it is unmanaged
+
+.Install prettier extension
+.Right click >> format document with>> configure default >> prettier
+.setting>> setting>> search, format on save>> check on, format on save
+
+
+copy paste
+   line copy
+      place curser in a line, copy, paste
+      alt+shiuft+down
+    word select
+      double click
+find and replace
+    ctrl+D 
+    ctrl+F     
